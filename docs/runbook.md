@@ -29,7 +29,7 @@ Python training is CPU-only and deterministic for the pinned scikit-learn versio
 
 ## Public GitHub Pages deployment
 
-The existing hosted site is private/owner-access only. The repo includes a separate static GitHub Pages workflow for a recruiter-accessible demo. After pushing to an owned public GitHub repo:
+The published demo is available at https://srijato2005.github.io/CampaignIQ-Bank-Marketing-Intelligence/. GitHub Pages is configured to deploy the static site via GitHub Actions. To reproduce the deployment in another owned public repository:
 
 1. Open repository Settings → Pages → Build and deployment → Source → GitHub Actions.
 2. Run the **Deploy dashboard to GitHub Pages** workflow (Actions tab), or push to the main branch.
