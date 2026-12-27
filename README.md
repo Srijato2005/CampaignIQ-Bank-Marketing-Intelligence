@@ -4,7 +4,7 @@
 
 CampaignIQ is an end-to-end analytics workspace for a retail bank's term-deposit outreach campaign. It combines exploratory data analysis, SQL business intelligence, leakage-aware propensity modeling, and a browser-based campaign planner that translates historical model scores into ranked outreach worklists.
 
-[Existing hosted dashboard (owner access required)](https://campaigniq-srijato.keenlapis1024.chatgpt.site) · [Business case study](docs/business-case.md) · [Model card](docs/model-card.md) · [Data dictionary](docs/data-dictionary.md) · [EDA notebook](notebooks/01_exploratory_analysis.ipynb)
+[Live interactive dashboard](https://srijato2005.github.io/CampaignIQ-Bank-Marketing-Intelligence/) · [Business case study](docs/business-case.md) · [Model card](docs/model-card.md) · [Data dictionary](docs/data-dictionary.md) · [EDA notebook](notebooks/01_exploratory_analysis.ipynb)
 
 > **Recruiter quick start:** The complete dashboard is included, with precomputed results. Run `python scripts/prepare_site.py` and `python -m http.server 8000 --directory dist`, then open http://localhost:8000. No credentials, databases, or model retraining required.
 
@@ -137,7 +137,7 @@ CampaignIQ/
 ├── verify_model.cjs             # Browser inference parity test
 ├── verify_planner.cjs           # Campaign worklist integrity test
 ├── dist/                        # Deployable frontend and fitted artifacts
-└── .github/workflows/           # CI checks and optional GitHub Pages deployment
+└── .github/workflows/           # CI checks and GitHub Pages deployment
 ```
 
 ## Reliability, limitations and responsible use
