@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CampaignIQ — real bank campaign analytics, chronological machine learning evaluation, and decision support.">
+<title>CampaignIQ | Marketing Intelligence</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script><script defer src="planner.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon"><span></span><span></span><span></span></div><div>Campaign<span class="mint">IQ</span><small>MARKETING INTELLIGENCE</small></div></div>
+  <div class="workspace-label"><div class="workspace-avatar">CI</div><div><strong>Retail banking</strong><small>Marketing analytics</small></div></div><div class="nav-label">PERFORMANCE</div>
+  <nav id="nav">
+    <button class="nav-btn active" data-page="overview"><span class="nav-icon">▦</span>Executive overview</button>
+    <button class="nav-btn" data-page="segments"><span class="nav-icon">◉</span>Campaign & segments</button>
+    <div class="nav-label nav-section">DECISION SUPPORT</div><button class="nav-btn" data-page="planner"><span class="nav-icon">▧</span>Campaign planner</button><button class="nav-btn" data-page="model"><span class="nav-icon">⌁</span>Predictive modeling</button>
+    <div class="nav-label nav-section">DATA & GOVERNANCE</div><button class="nav-btn" data-page="explorer"><span class="nav-icon">▤</span>Data explorer</button>
+    <button class="nav-btn" data-page="method"><span class="nav-icon">◇</span>Methodology & SQL</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="source-pill"><i></i> Historical research dataset</div><p>May 2008 – November 2010<br>Portuguese banking institution</p><div class="author"><div class="avatar">SB</div><div><strong>Srijato Banerjee</strong><small>Analytics portfolio</small></div></div></div>
+</aside>
+<main>
+<header class="topbar"><div class="crumb">Workspace <span>/</span> <strong id="crumb">Executive overview</strong></div><div class="topbar-actions"><span class="historic-label"><span class="status-indicator"></span> Historical workspace</span><button class="secondary" id="downloadData">Export filtered data</button></div></header>
+<div class="content">
+<div id="loading" class="loading"><div class="spinner"></div>Loading original campaign records and model results…</div>
+<div id="error" role="alert" hidden class="error"></div>
+<section id="app" hidden>
+<div id="pageIntro"></div>
+<div id="filterBar" class="filterbar">
+ <div class="field"><label for="month">Month</label><select id="month"></select></div>
+ <div class="field"><label for="contact">Contact channel</label><select id="contact"></select></div>
+ <div class="field"><label for="job">Occupation</label><select id="job"></select></div>
+ <div class="field"><label for="poutcome">Previous outcome</label><select id="poutcome"></select></div>
+ <div class="field"><label for="outcome">Subscription</label><select id="outcome"><option value="">All outcomes</option><option value="yes">Subscribed</option><option value="no">Not subscribed</option></select></div>
+ <button id="reset" class="ghost">Reset</button>
+</div>
+<div id="view"></div>
+<footer>CampaignIQ • Independent portfolio case study • Data: <a target="_blank" rel="noopener" href="https://archive.ics.uci.edu/dataset/222/bank+marketing">UCI Bank Marketing</a> • Historic, observational analysis — not a live bank system.</footer>
+</section></div>
+</main>
+</body></html>
